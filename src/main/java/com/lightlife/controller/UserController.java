@@ -45,6 +45,11 @@ public class UserController {
         }
     }
 
+    @PostMapping("/logout")
+    public Result<Void> logout() {
+        return Result.success();
+    }
+
     @GetMapping("/info")
     public Result<User> getUserInfo(HttpServletRequest request) {
         try {
